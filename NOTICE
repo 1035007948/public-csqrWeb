@@ -1,0 +1,32 @@
+NOTICE
+
+校园班车排队容量与临时加车交互复核工作台
+Copyright (c) 2024 Campus Bus Workbench Project
+
+本项目是一个纯前端业务演示系统，用于校园班车调度场景的数据管理和决策支持。
+
+技术栈:
+- Vue 3.4+
+- TypeScript 5.3+
+- Vite 5.1+
+- Element Plus 2.6+
+- Pinia 2.1+
+- ECharts 5.5+
+
+第三方依赖:
+- @element-plus/icons-vue: MIT License
+- echarts: Apache License 2.0
+- vue-echarts: MIT License
+- @vueuse/core: MIT License
+- zod: MIT License
+- dayjs: MIT License
+- uuid: MIT License
+- vitest: MIT License
+- jsdom: MIT License
+
+项目用途:
+本系统仅供学习和演示使用，不应用于生产环境。
+所有数据存储在浏览器本地（IndexedDB），不具备生产级安全性和可靠性保证。
+
+联系方式:
+如有问题或建议，请通过GitHub Issues反馈。
